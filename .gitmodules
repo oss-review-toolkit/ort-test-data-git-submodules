@@ -1,6 +1,6 @@
 [submodule "test-data-npm"]
 	path = test-data-npm
-	url = https://github.com/oss-review-toolkit/ort-test-data-npm.git
+	url = git://github.com/oss-review-toolkit/ort-test-data-npm.git
 [submodule "commons-text"]
 	path = commons-text
-	url = https://github.com/apache/commons-text.git
+	url = git://github.com/apache/commons-text.git
